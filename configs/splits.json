@@ -1,0 +1,21 @@
+{
+  "train": [
+    "shift_letters",
+    "filter_mod",
+    "count_runs",
+    "digit_count",
+    "take_stride",
+    "clip_values",
+    "join_chunks",
+    "sum_below",
+    "suffix_count"
+  ],
+  "test": [
+    "rotate_list",
+    "longest_streak",
+    "digits_in_base",
+    "run_filter",
+    "neighbor_gap",
+    "replace_nth"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "revision": "ea3f2471cf1b1f0db85067f1ef93848e38e88c25",
+  "seed": 2026,
+  "variants": 8,
+  "visible_cases": 3,
+  "private_cases": 18,
+  "attempts": 5,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "max_new_tokens": 192,
+  "max_length": 512,
+  "rank": 8,
+  "alpha": 16,
+  "learning_rate": 0.0002,
+  "epochs": 4,
+  "global_batch": 8,
+  "max_grad_norm": 1,
+  "gpu_usd_per_hour": null,
+  "judge_image": "python:3.11-slim"
+}
